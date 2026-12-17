@@ -1,0 +1,9 @@
+torch
+transformers>=4.45,<5
+datasets
+accelerate
+sentencepiece
+numpy
+pandas
+matplotlib
+jupyterlab

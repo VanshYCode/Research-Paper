@@ -1,0 +1,11 @@
+.venv/
+.env*
+__pycache__/
+.ipynb_checkpoints/
+prompt_injection_results*/
+*.zip
+*.safetensors
+*.bin
+*.pt
+.vscode/
+.idea/
